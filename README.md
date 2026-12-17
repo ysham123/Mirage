@@ -1,18 +1,23 @@
-<div align="center">
+<p align="center">
+  <img src=".github/assets/banner.svg" alt="Mirage — Deterministic policy gateway for AI agent actions" width="100%" />
+</p>
 
-# Mirage
+<p align="center">
+  <a href="https://github.com/ysham123/Mirage/actions/workflows/ci.yml"><img src="https://github.com/ysham123/Mirage/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+  <a href="https://pypi.org/project/mirage-ci/"><img src="https://img.shields.io/pypi/v/mirage-ci.svg?style=flat-square&color=34D399" alt="PyPI" /></a>
+  <a href="https://pypi.org/project/mirage-ci/"><img src="https://img.shields.io/pypi/pyversions/mirage-ci.svg?style=flat-square" alt="Python" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0F172A?style=flat-square" alt="License: MIT" /></a>
+  <a href="https://yosefshammout.com/projects/mirage"><img src="https://img.shields.io/badge/Case_Study-yosefshammout.com-0F172A?style=flat-square&logo=safari&logoColor=38BDF8" alt="Case Study" /></a>
+</p>
 
-**A deterministic policy gateway for AI agent actions.**<br>
-One YAML policy file enforces at runtime and gates CI before merge. No model in the decision loop.
-
-[![CI](https://github.com/ysham123/Mirage/actions/workflows/ci.yml/badge.svg)](https://github.com/ysham123/Mirage/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/mirage-ci.svg)](https://pypi.org/project/mirage-ci/)
-[![Python](https://img.shields.io/pypi/pyversions/mirage-ci.svg)](https://pypi.org/project/mirage-ci/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-222222)](LICENSE)
-
-[Quick start](#quick-start) · [Policies](#policies-you-can-express) · [Benchmarks](#benchmarks) · [Integrate](#integrate-your-own-agent) · [Console](#action-review-console) · [Docs](#documentation)
-
-</div>
+<p align="center">
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#policies-you-can-express">Policies</a> ·
+  <a href="#benchmarks">Benchmarks</a> ·
+  <a href="#integrate-your-own-agent">Integrate</a> ·
+  <a href="#action-review-console">Console</a> ·
+  <a href="#documentation">Docs</a>
+</p>
 
 ---
 
